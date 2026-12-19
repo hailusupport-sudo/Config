@@ -1,6 +1,6 @@
 {
-  "lite_model_name": "veo-3.1-lite-low-priority",
-  "omni_model_name": "veo-3.1-lite-low-priority",
+  "lite_model_name": "veo-3.1-lite",
+  "omni_model_name": "veo-3.1-lite",
   "daily_count_lite": 15,
   "daily_count_omni": 5,
   "lite_image_model_name": "nano-banana-2-lite",
@@ -9,6 +9,6 @@
   "omni_duration": 10,
   "daily_count_image": 15,
   "omni_mails": [
-    "xaydarovagulare20@gmail.com"
+    "programanalyzer1@gmail.com"
   ]
 }
