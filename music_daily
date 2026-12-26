@@ -1,3 +1,4 @@
 {
-  "daily_limit" 3
+  "daily_limit" 10,
+  "free_limit": 2,
 }
