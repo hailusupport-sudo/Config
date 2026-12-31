@@ -1,6 +1,6 @@
 {
-   "daily_pro": 12,
-   "daily_limit": 30,
+   "daily_pro": 50,
+   "daily_limit": 100,
    "model_name_pro": "nano-banana-pro",
    "model_name_lite": "nano-banana-2-lite",
    "free_limit": 2,
